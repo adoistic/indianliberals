@@ -1,17 +1,34 @@
 ---
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import { getCollection, render } from "astro:content";
+import { hreflangAlternates, shouldNoindex } from "~/lib/i18n";
 
 export async function getStaticPaths() {
-  const opinions = await getCollection("opinions", (o) => !o.data.draft);
+  const opinions = await getCollection(
+    "opinions",
+    (o) => !o.data.draft && o.data.language === "en",
+  );
   return opinions.map((o) => ({ params: { slug: o.id }, props: { o } }));
 }
 
 const { o } = Astro.props;
 const { Content } = await render(o);
+
+const hreflang = hreflangAlternates(
+  "opinions",
+  o.id,
+  o.data.language,
+  o.data.translations,
+  Astro.site!.origin,
+);
 ---
 
-<BaseLayout title={`${o.data.title} — Indian Liberals`}>
+<BaseLayout
+  title={`${o.data.title} — Indian Liberals`}
+  lang={o.data.language}
+  hreflang={hreflang}
+  noindex={shouldNoindex(o.data.translation_status)}
+>
   <article class="mx-auto max-w-3xl px-6 py-12 md:py-16">
     <header class="border-b border-(--color-border) pb-8 mb-10">
       <p class="text-xs uppercase tracking-widest text-(--color-saffron-700) font-(family-name:--font-ui) font-semibold mb-3">
