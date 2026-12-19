@@ -12,7 +12,7 @@ noindex: true
 needs_review: true
 draft: false
 ---
-_Mirrored from [ThePrint](https://theprint.in/opinion/indian-liberals-matter/parliamentary-democracy-defections-corruption-1993-essay/3124518/) on 2026-12-12. Originally published 2026-12-12. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
+_Mirrored from [ThePrint](https://theprint.in/opinion/indian-liberals-matter/parliamentary-democracy-defections-corruption-1993-essay/3124518/) on 2026-12-19. Originally published 2026-12-12. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
 
 # Why this scholar blamed parliamentary democracy for defections and corruption in his 1993 essay
 

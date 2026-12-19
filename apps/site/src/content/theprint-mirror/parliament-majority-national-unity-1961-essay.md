@@ -12,7 +12,7 @@ noindex: true
 needs_review: true
 draft: false
 ---
-_Mirrored from [ThePrint](https://theprint.in/opinion/indian-liberals-matter/parliament-majority-national-unity-1961-essay/3118416/) on 2026-12-12. Originally published 2026-12-05. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
+_Mirrored from [ThePrint](https://theprint.in/opinion/indian-liberals-matter/parliament-majority-national-unity-1961-essay/3118416/) on 2026-12-19. Originally published 2026-12-05. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
 
 # Parliament majority isn’t enough to convey national unity, a scholar argued in 1961
 

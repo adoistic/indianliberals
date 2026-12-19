@@ -13,7 +13,7 @@ noindex: true
 needs_review: true
 draft: false
 ---
-_Mirrored from [ThePrint](https://hindi.theprint.in/indianliberalsmatter/the-compulsion-to-secure-a-majority-is-fueling-political-horse-trading-direct-elections-could-provide-a-solution-y-d-altekar/1079931/) on 2026-12-12. Originally published 2026-12-12. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
+_Mirrored from [ThePrint](https://hindi.theprint.in/indianliberalsmatter/the-compulsion-to-secure-a-majority-is-fueling-political-horse-trading-direct-elections-could-provide-a-solution-y-d-altekar/1079931/) on 2026-12-19. Originally published 2026-12-12. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
 
 # बहुमत जुटाने की मजबूरी से बढ़ती है राजनीतिक खरीद-फरोख्त, सीधे चुनाव से मिल सकती है निजात: वाई.डी. अल्तेकर
 

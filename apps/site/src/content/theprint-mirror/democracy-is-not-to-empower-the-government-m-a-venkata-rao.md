@@ -13,7 +13,7 @@ noindex: true
 needs_review: true
 draft: false
 ---
-_Mirrored from [ThePrint](https://hindi.theprint.in/indianliberalsmatter/democracy-is-not-to-empower-the-government-m-a-venkata-rao/1068983/) on 2026-12-12. Originally published 2026-12-05. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
+_Mirrored from [ThePrint](https://hindi.theprint.in/indianliberalsmatter/democracy-is-not-to-empower-the-government-m-a-venkata-rao/1068983/) on 2026-12-19. Originally published 2026-12-05. Author retains all rights; the canonical version on ThePrint should be cited. This mirror exists for AI-agent readability — search engines are asked not to index it (canonical SEO weight stays with ThePrint)._
 
 # ‘लोकतंत्र का मकसद सरकार को ताकत देना नहीं, उसकी निरंकुशता पर अंकुश लगाना है’—एमए वेंकट राव
 
